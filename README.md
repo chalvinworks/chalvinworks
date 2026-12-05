@@ -6,8 +6,8 @@
 
 [![Email](https://img.shields.io/badge/Email-calvin109%40gmail.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:calvin109@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-chalvinworks-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chalvinworks)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Add_Your_Link-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](#)
-[![Social](https://img.shields.io/badge/Social-Add_Your_Link-EC4899?style=for-the-badge&logo=instagram&logoColor=white)](#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Google_Drive-0F172A?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1NF9AXW89mdMk0u6bfX37aybYMW5NdM5K/view?usp=sharing)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-chalvin109-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chalvin109/)
 
 </div>
 
@@ -30,9 +30,11 @@ Informatics student at **Universitas Udayana** (Bali) building practical applica
 
 ### Databases, IDEs, Networking & Creative Editing
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,vscode,androidstudio,obs,figma,blender,pr,ae,git,github" alt="MySQL, SQLite, VS Code, Android Studio, OBS Studio, Figma, Blender, Premiere Pro, After Effects, Git, GitHub" />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,vscode,androidstudio,figma,blender,pr,ae,git" alt="MySQL, SQLite, VS Code, Android Studio, Figma, Blender, Premiere Pro, After Effects, Git" />
 </p>
 <p>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/OBS_Studio-302E31?style=flat-square&logo=obsstudio&logoColor=white" alt="OBS Studio" />
   <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />
   <img src="https://img.shields.io/badge/UI%2FUX_&_Visual_Craft-7C3AED?style=flat-square&logo=figma&logoColor=white" alt="UI/UX & Visual Craft" />
@@ -51,8 +53,9 @@ Informatics student at **Universitas Udayana** (Bali) building practical applica
 
 ## 🌐 Connect & Links
 * ✉️ **Personal Email:** `calvin109@gmail.com`
-* 💻 **GitHub:** `https://github.com/chalvinworks`
-* 🔗 **Portfolio / Social Media:** *(Replace `#` badges above or add your LinkedIn, Instagram, or portfolio URLs here)*
+* 💻 **GitHub:** [github.com/chalvinworks](https://github.com/chalvinworks)
+* 💼 **LinkedIn:** [linkedin.com/in/chalvin109](https://www.linkedin.com/in/chalvin109/)
+* 📂 **Portfolio:** [View Portfolio](https://drive.google.com/file/d/1NF9AXW89mdMk0u6bfX37aybYMW5NdM5K/view?usp=sharing)
 
 ---
 
