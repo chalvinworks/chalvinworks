@@ -1,14 +1,31 @@
-### Hi, I'm Chalvin109 (`chalvinworks`)
+### 👋 Hey, I'm Chalvin109 (`chalvinworks`)
 
-Informatics student at **Universitas Udayana** based in Bali, interested in **Web & Mobile Development**, **UI/UX Design**, and **Problem Solving**.
+💻 **Informatics Student @ Universitas Udayana** (Bali)  
+🎨 Blending **UI/UX Design**, **Web & Mobile Apps**, and **Visual Storytelling** into clean, usable builds.
 
-#### Core Focus & Stack
-* **Languages:** Python, Java, JavaScript / TypeScript, HTML & CSS, SQL
-* **Frameworks & Tools:** Android Studio, React / Vite, JavaFX, MySQL, SQLite, Git & GitHub
-* **Design & Media:** Figma, UI/UX Prototyping, Motion & Visual Storytelling
+---
 
-#### Highlights
-* Building mobile, web, and academic computing projects with a focus on clean structure and usability.
+#### 🚀 What I Build & Explore
+* 📱 **Mobile & Desktop Apps:** Android apps (Java, XML, SQLite) & desktop/database systems (Java, JavaFX, MySQL)
+* 🌐 **Web & Interactive Motion:** Modern web interfaces, React/Vite apps, and motion graphics
+* 🎨 **UI/UX & Visual Craft:** Interface layouts, custom typography/monograms, and visual storytelling
+* 🧠 **CS & Problem Solving:** Algorithms, automata/formal languages, parsers, and structured data
 
-#### Contact
-* Email: `lahagu.2508561041@student.unud.ac.id`
+---
+
+#### 🛠️ Tech & Creative Stack
+* **Code & Data:** `Python` · `Java` · `JavaScript / TypeScript` · `HTML / CSS` · `SQL` · `MySQL` · `SQLite`
+* **Tools & Environments:** `Android Studio` · `VS Code` · `React / Vite` · `JavaFX` · `Git & GitHub` · `Cisco Packet Tracer`
+* **Design & Media:** `Figma` · `UI/UX` · `Motion Graphics` · `Video & Sound` · `3D`
+
+---
+
+#### ⚡ Outside the IDE
+* 🎸 Playing music & exploring sound/visual rhythm
+* 🎬 Visual storytelling & motion experiments
+* 🎮 Casual gaming sessions & epic soundtracks
+
+---
+
+#### 📫 Let's Connect
+* ✉️ **Email:** `lahagu.2508561041@student.unud.ac.id`
