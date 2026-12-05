@@ -13,11 +13,6 @@
 
 ---
 
-## 📌 Quick Note
-Informatics student at **Universitas Udayana** (Bali) building practical applications, clean interfaces, and visual media—bridging code, structured data, UI/UX, and motion/video craft.
-
----
-
 ## 🛠️ Tech Stack & Tools
 
 ### Languages, Markup & UI
