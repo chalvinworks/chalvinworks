@@ -20,22 +20,25 @@ Informatics student at **Universitas Udayana** (Bali) building practical applica
 
 ## 🛠️ Tech Stack & Tools
 
-### Languages, Web & Frameworks
+### Languages, Markup & UI
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,c,react,vite" alt="Python, Java, JS, TS, HTML, CSS, C, React, Vite" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css" alt="C, C++, Python, JavaScript, HTML, CSS" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/JavaFX-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="JavaFX" />
+  <img src="https://img.shields.io/badge/XML-FF6600?style=flat-square&logo=xml&logoColor=white" alt="XML" />
 </p>
 
-### Databases, IDEs, Networking & Creative Editing
+### Databases, IDEs & Creative Editing
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,vscode,androidstudio,figma,blender,pr,ae,git" alt="MySQL, SQLite, VS Code, Android Studio, Figma, Blender, Premiere Pro, After Effects, Git" />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,vscode,figma,blender,pr,ae,git" alt="MySQL, SQLite, VS Code, Figma, Blender, Premiere Pro, After Effects, Git" />
 </p>
 <p>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Resolume_Arena-E11D48?style=flat-square&logoColor=white" alt="Resolume Arena" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio" />
   <img src="https://img.shields.io/badge/OBS_Studio-302E31?style=flat-square&logo=obsstudio&logoColor=white" alt="OBS Studio" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />
   <img src="https://img.shields.io/badge/UI%2FUX_&_Visual_Craft-7C3AED?style=flat-square&logo=figma&logoColor=white" alt="UI/UX & Visual Craft" />
 </p>
@@ -45,9 +48,9 @@ Informatics student at **Universitas Udayana** (Bali) building practical applica
 ## 🚀 Projects & Focus Areas
 * 📊 **Web & Interactive UI (`petacapaian` & Web Apps):** Building interactive web experiences, achievement/learning tracking interfaces, and clean UI/UX flows.
 * 📱 **Mobile & Academic Tools (`PilahIN` & Coursework):** Developing Android applications and academic/computing tools for real-world and classroom workflows.
-* 🗄️ **Database, Backend & Desktop Systems:** Designing relational schemas, SQL queries, and Java/JavaFX applications backed by structured data.
+* 🗄️ **Database, Backend & Desktop Systems:** Designing relational schemas, SQL queries, and JavaFX/application systems backed by structured data.
 * 🧩 **Algorithms, Automata & Systems:** Exploring algorithm design/analysis, formal languages & parsing, and network simulation in Cisco Packet Tracer.
-* 🎬 **Motion, Video & 3D Craft:** Combining interface design with video editing, motion graphics, OBS workflows, and 3D exploration.
+* 🎬 **Motion, Video & Visual Craft:** Combining interface design with video editing, motion graphics, OBS/Resolume workflows, and 3D exploration.
 
 ---
 
