@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Chalvin109 (`chalvinworks`)
 
-<!--
-**chalvinworks/chalvinworks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Informatics student at **Universitas Udayana** based in Bali, interested in **Web & Mobile Development**, **UI/UX Design**, and **Problem Solving**.
 
-Here are some ideas to get you started:
+#### Core Focus & Stack
+* **Languages:** Python, Java, JavaScript / TypeScript, HTML & CSS, SQL
+* **Frameworks & Tools:** Android Studio, React / Vite, JavaFX, MySQL, SQLite, Git & GitHub
+* **Design & Media:** Figma, UI/UX Prototyping, Motion & Visual Storytelling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Highlights
+* Building mobile, web, and academic computing projects with a focus on clean structure and usability.
+
+#### Contact
+* Email: `lahagu.2508561041@student.unud.ac.id`
