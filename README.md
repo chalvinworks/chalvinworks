@@ -1,31 +1,51 @@
-### 👋 Hey, I'm Chalvin109 (`chalvinworks`)
+<div align="center">
 
-💻 **Informatics Student @ Universitas Udayana** (Bali)  
-🎨 Blending **UI/UX Design**, **Web & Mobile Apps**, and **Visual Storytelling** into clean, usable builds.
+# Hi 👋 I'm Chalvin109 (`chalvinworks`)
 
----
+### Informatics Student @ Universitas Udayana • Web, Mobile & UI/UX Builder
 
-#### 🚀 What I Build & Explore
-* 📱 **Mobile & Desktop Apps:** Android apps (Java, XML, SQLite) & desktop/database systems (Java, JavaFX, MySQL)
-* 🌐 **Web & Interactive Motion:** Modern web interfaces, React/Vite apps, and motion graphics
-* 🎨 **UI/UX & Visual Craft:** Interface layouts, custom typography/monograms, and visual storytelling
-* 🧠 **CS & Problem Solving:** Algorithms, automata/formal languages, parsers, and structured data
+[![Email](https://img.shields.io/badge/Email-lahagu.2508561041%40student.unud.ac.id-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lahagu.2508561041@student.unud.ac.id)
+[![GitHub](https://img.shields.io/badge/GitHub-chalvinworks-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chalvinworks)
+
+</div>
 
 ---
 
-#### 🛠️ Tech & Creative Stack
-* **Code & Data:** `Python` · `Java` · `JavaScript / TypeScript` · `HTML / CSS` · `SQL` · `MySQL` · `SQLite`
-* **Tools & Environments:** `Android Studio` · `VS Code` · `React / Vite` · `JavaFX` · `Git & GitHub` · `Cisco Packet Tracer`
-* **Design & Media:** `Figma` · `UI/UX` · `Motion Graphics` · `Video & Sound` · `3D`
+## 🌐 Connect with Me
+* 🎓 **Campus / Academic:** Informatics, Universitas Udayana (Bali)
+* ✉️ **Direct Email:** `lahagu.2508561041@student.unud.ac.id`
+* *(Tambahkan link LinkedIn, Instagram, atau portfolio websitemu di sini kalau sudah siap)*
 
 ---
 
-#### ⚡ Outside the IDE
-* 🎸 Playing music & exploring sound/visual rhythm
-* 🎬 Visual storytelling & motion experiments
-* 🎮 Casual gaming sessions & epic soundtracks
+## 🛠️ Tech Stack & Tools
+
+### Languages & Core
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,mysql,sqlite" alt="Languages & Databases" />
+</p>
+
+### Frameworks, IDEs & Creative Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=androidstudio,vscode,react,vite,git,github,figma,blender" alt="Tools & Design" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/JavaFX-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cisco_Packet_Tracer-049FD9?style=flat-square&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Motion_&_Video-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/UI%2FUX_Design-EC4899?style=flat-square&logo=figma&logoColor=white" />
+</p>
 
 ---
 
-#### 📫 Let's Connect
-* ✉️ **Email:** `lahagu.2508561041@student.unud.ac.id`
+## 🚀 What I'm Working On
+* 📱 **Mobile & Desktop Apps:** Building Android applications and database-backed systems (`PilahIN`, `B-Court`, and academic tools).
+* 🌐 **Web & Interactive UI:** Developing clean web apps and interfaces (`petacapaian`, furniture & electronics catalog UI/UX).
+* 🧠 **CS & Algorithms:** Exploring automata, formal languages, parsers (`TBO_KASUS-5`), and algorithm analysis.
+* 🎬 **Visual & Media Craft:** Experimenting with motion graphics, visual storytelling, music, and 3D basics.
+
+---
+
+## 💬 Dev Note
+> *"Clean structure, thoughtful UI, and steady commits turn ideas into real software."*
